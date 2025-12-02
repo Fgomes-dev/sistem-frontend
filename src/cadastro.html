@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<html>
+
+<head>
+    <tittle></tittle>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="cadastro.css" />
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="box">
+
+            <h1>Cadastro</h1>
+
+            <img height="100" src="../logo.png">
+
+            <form id="formulario-cadastro">
+
+                <div class="form-row">
+                    <div class="col-6">
+                        <label for="txtNome"></label>
+                        <input type="text" class="caixa-de-texto" id="txtNome" placeholder="Nome">
+
+                    </div>
+                    <div>
+                        <label for="txtSobreNome"></label>
+                        <input type="text" class="caixa-de-texto" id="txtSobreNome" placeholder="Sobre Nome">
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+                    <div class="col-6">
+                        <label for="txtEmail"></label>
+                        <input type="email" class="caixa-de-texto" name="email" id="txtEmail" placeholder="E-mail">
+                    </div>
+                    <div>
+                        <label for="txtTelefone"></label>
+                        <input type="number" class="caixa-de-texto" id="txtTelefone" placeholder="Telefone">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="col-6">
+                        <label for="slcgereno"></label>
+                        <select id="slcgereno" class="caixa-de-texto" name="slcgereno" placeholder="Gênero">
+                            <option value="" selected disabled>Selecionar</option>
+                            <option value="a">Prefiro não falar</option>
+                            <option value="mc">Masculino</option>
+                            <option value="fm">Feminino</option>
+                        </select>
+                        </div>
+                    <div>
+                            <label for="txtSenha"></label>
+                            <input type="password" class="caixa-de-texto" id="txtSenha" name="password" placeholder="Criar Senha">                        
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <button id="botao" class="bton2">Cadastrar</button>
+
+                </div>
+
+                 <span id="spnErro" class="erro"></span>
+
+                <p>Já possuo cadastro:<a href="login.html">Tenho cadastro</a></p>              
+
+        </div>        
+
+            </form>                
+    </div>
+    </div>
+
+    </select>
+
+    <script src="cadastro.js"></script>
+</body>
+
+</html>

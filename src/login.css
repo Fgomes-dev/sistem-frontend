@@ -1,0 +1,24 @@
+
+input[type="email"],
+input[type="password"] 
+{    
+    width: 80%;
+    padding: 10px;
+    margin-left: 40px;
+    
+}
+.esqueci-senha {
+   float: right;
+   font-size: 14px;
+}
+.box {
+    width: 380px;
+
+}
+.button1 {
+    margin-left: 110px;
+}
+
+
+
+
